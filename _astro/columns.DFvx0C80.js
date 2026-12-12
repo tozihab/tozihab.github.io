@@ -1,0 +1,1 @@
+function e(e){let t=Object.values(e).map(e=>e.length);if(t.length===0)return 0;let n=t[0]??0;return t.every(e=>e===n)?n:-1}function t(t){let n=e(t);if(n<0)throw Error(`columns: столбцы разной длины`);let r=Object.keys(t),i=[];for(let e=0;e<n;e++){let n={};for(let i of r)n[i]=t[i][e];i.push(n)}return i}export{t as n,e as t};

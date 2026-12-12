@@ -1,0 +1,1 @@
+function e(e){if(typeof e!=`string`)return null;let t=/^#([0-9a-f]{3,8})$/i.exec(e.trim());if(!t)return null;let n=(t[1]??``).toLowerCase();return n.length===3||n.length===4?`#${n[0]}${n[0]}${n[1]}${n[1]}${n[2]}${n[2]}`:n.length===6||n.length===8?`#${n.slice(0,6)}`:null}function t(t){let n=e(t);return n?`--fam:${n}`:``}export{e as n,t};

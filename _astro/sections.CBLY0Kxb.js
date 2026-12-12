@@ -1,0 +1,1 @@
+var e={majestic:[`maps`,`captures`,`families`,`servers`,`arena`,`players`,`market`,`weapons`,`mcl`,`tools`,`guides`,`events`],russiaonline:[`servers`,`arena`,`market`,`guides`]};[...e.majestic],[...e.russiaonline];var t=(e,t)=>`/${e}/${t}`;export{t};
