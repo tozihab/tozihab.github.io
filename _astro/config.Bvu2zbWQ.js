@@ -1,0 +1,1 @@
+var e={mode:`release`,robots:`index`,site:`https://tozihab.github.io`,apiBase:`https://tozihab.vercel.app/api`,liveBase:`/live/`,launchAt:`2027-02-06T12:00:00+03:00`,bot:`TOZIHABbot`,metrika:0x6dae17f,verify:{yandex:`26eca3740fdec44a`,google:`q_lZV7TdIDo8zhLhwEfn0SMv-LlePpbOQVgy37clfzw`}};export{e as t};

@@ -1,0 +1,1 @@
+var e=null,t=null,n;function r(r,i=3600){e&&t||(e=document.createElement(`div`),e.className=`toast`,e.setAttribute(`role`,`status`),e.hidden=!0,t=document.createElement(`span`),t.className=`toast__t`,e.appendChild(t),document.body.appendChild(e)),t.textContent=r,e.hidden=!0,e.offsetWidth,e.hidden=!1,clearTimeout(n),n=setTimeout(()=>{e&&(e.hidden=!0)},i)}export{r as t};
